@@ -1,0 +1,39 @@
+body {
+    font-family: Arimo, sans-serif;
+    background-color: #ffefef;
+    color: #000000;
+    margin: 20px;
+    padding: 10px;
+}
+.header {
+    background-color: #e0e0e0;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    margin-bottom: 20px;
+}
+a {
+    color: #5E5694;
+}
+a:hover {
+    text-decoration: underline;
+}
+h1 {
+    color: #333333;
+    font-size: 26px;
+}
+.btn {
+    background-color: #dddddd;
+    color: black;
+    padding: 8px 15px;
+    border: 1px solid black;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn:hover {
+    background-color: #cccccc;
+}
+hr {
+    margin-top: 40px;
+    border: 0;
+    border-top: 1px solid #ccc;
+}
